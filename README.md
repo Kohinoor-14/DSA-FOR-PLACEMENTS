@@ -7,11 +7,13 @@
 | [0088-merge-sorted-array](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0169-majority-element) |
+| [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
 | [2965-find-missing-and-repeated-values](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0169-majority-element) |
+| [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
 | [2965-find-missing-and-repeated-values](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2965-find-missing-and-repeated-values) |
 ## Math
 |  |
@@ -30,6 +32,7 @@
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0169-majority-element) |
+| [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
 ## Counting
 |  |
 | ------- |
@@ -46,4 +49,20 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0136-single-number) |
+## String
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
