@@ -48,6 +48,7 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0088-merge-sorted-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -56,6 +57,7 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
 |  |
 | ------- |
