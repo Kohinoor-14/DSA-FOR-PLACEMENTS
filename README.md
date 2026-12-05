@@ -20,6 +20,7 @@
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0050-powx-n) |
 | [2965-find-missing-and-repeated-values](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2965-find-missing-and-repeated-values) |
 ## Matrix
 |  |
@@ -89,4 +90,8 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
