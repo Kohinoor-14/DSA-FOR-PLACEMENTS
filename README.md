@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0011-container-with-most-water) |
 | [0053-maximum-subarray](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -48,6 +49,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0011-container-with-most-water) |
 | [0088-merge-sorted-array](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0088-merge-sorted-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bit Manipulation
@@ -103,4 +105,8 @@
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
