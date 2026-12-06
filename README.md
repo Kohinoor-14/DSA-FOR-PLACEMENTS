@@ -11,6 +11,7 @@
 | [0136-single-number](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0169-majority-element) |
 | [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2097-valid-arrangement-of-pairs) |
 | [2965-find-missing-and-repeated-values](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
@@ -67,6 +68,7 @@
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -85,6 +87,7 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
@@ -109,4 +112,16 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0011-container-with-most-water) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
