@@ -61,6 +61,7 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
@@ -83,6 +84,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Graph Theory
 |  |
 | ------- |
@@ -112,6 +114,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0011-container-with-most-water) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Eulerian Circuit
 |  |
 | ------- |
