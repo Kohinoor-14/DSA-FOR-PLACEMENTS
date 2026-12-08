@@ -14,6 +14,7 @@
 | [0169-majority-element](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0169-majority-element) |
 | [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2256-minimum-average-difference) |
 | [2965-find-missing-and-repeated-values](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
@@ -141,4 +142,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0075-sort-colors) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
