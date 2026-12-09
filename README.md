@@ -15,12 +15,14 @@
 | [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2301-match-substring-after-replacement) |
 | [2965-find-missing-and-repeated-values](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0169-majority-element) |
 | [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
+| [2301-match-substring-after-replacement](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2301-match-substring-after-replacement) |
 | [2965-find-missing-and-repeated-values](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2965-find-missing-and-repeated-values) |
 ## Math
 |  |
@@ -69,6 +71,7 @@
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
@@ -146,4 +149,8 @@
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2256-minimum-average-difference) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
