@@ -26,6 +26,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0169-majority-element) |
 | [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2295-replace-elements-in-an-array) |
@@ -84,6 +85,7 @@
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -177,4 +179,8 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0074-search-a-2d-matrix) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
