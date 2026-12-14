@@ -17,6 +17,7 @@
 | [0136-single-number](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0169-majority-element) |
 | [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2295-replace-elements-in-an-array) |
@@ -42,6 +43,7 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0074-search-a-2d-matrix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2965-find-missing-and-repeated-values](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2965-find-missing-and-repeated-values) |
 ## Divide and Conquer
 |  |
@@ -114,6 +116,7 @@
 | [0053-maximum-subarray](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Graph Theory
 |  |
 | ------- |
