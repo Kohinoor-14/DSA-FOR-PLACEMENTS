@@ -13,6 +13,7 @@
 | [0073-set-matrix-zeroes](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0075-sort-colors) |
+| [0079-word-search](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0136-single-number) |
@@ -47,6 +48,7 @@
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0079-word-search) |
 | [1992-find-all-groups-of-farmland](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2965-find-missing-and-repeated-values](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2965-find-missing-and-repeated-values) |
@@ -93,6 +95,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0079-word-search](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0079-word-search) |
 | [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -103,6 +106,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0079-word-search) |
 | [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1992-find-all-groups-of-farmland) |
@@ -193,4 +197,8 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0003-longest-substring-without-repeating-characters) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
