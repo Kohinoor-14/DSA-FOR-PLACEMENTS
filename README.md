@@ -28,6 +28,7 @@
 | [2965-find-missing-and-repeated-values](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2965-find-missing-and-repeated-values) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -203,4 +204,8 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0079-word-search) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
