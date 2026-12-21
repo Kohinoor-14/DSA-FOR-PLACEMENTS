@@ -18,6 +18,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0169-majority-element) |
+| [0238-product-of-array-except-self](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0238-product-of-array-except-self) |
 | [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1992-find-all-groups-of-farmland) |
@@ -196,6 +197,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0238-product-of-array-except-self) |
 | [2256-minimum-average-difference](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2256-minimum-average-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## String Matching
