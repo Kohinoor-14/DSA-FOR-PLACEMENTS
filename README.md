@@ -43,6 +43,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2301-match-substring-after-replacement) |
 | [2965-find-missing-and-repeated-values](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2965-find-missing-and-repeated-values) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
 | ------- |
@@ -73,11 +74,13 @@
 | [0088-merge-sorted-array](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0169-majority-element) |
 | [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0169-majority-element) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -109,6 +112,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3983-subsequence-after-one-replacement) |
@@ -172,6 +176,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0011-container-with-most-water) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Eulerian Circuit
 |  |
