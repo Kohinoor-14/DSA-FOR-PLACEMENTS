@@ -49,6 +49,7 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0050-powx-n) |
+| [0319-bulb-switcher](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0319-bulb-switcher) |
 | [2965-find-missing-and-repeated-values](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2965-find-missing-and-repeated-values) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
@@ -236,4 +237,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
