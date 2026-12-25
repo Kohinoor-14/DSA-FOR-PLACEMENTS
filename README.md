@@ -50,6 +50,7 @@
 | ------- |
 | [0050-powx-n](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0050-powx-n) |
 | [0319-bulb-switcher](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0672-bulb-switcher-ii) |
 | [2965-find-missing-and-repeated-values](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2965-find-missing-and-repeated-values) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
@@ -103,6 +104,7 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0136-single-number) |
+| [0672-bulb-switcher-ii](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0672-bulb-switcher-ii) |
 ## String
 |  |
 | ------- |
@@ -123,6 +125,7 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0079-word-search) |
+| [0672-bulb-switcher-ii](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1992-find-all-groups-of-farmland) |
@@ -130,6 +133,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1992-find-all-groups-of-farmland) |
