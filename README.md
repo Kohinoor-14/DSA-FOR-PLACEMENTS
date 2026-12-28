@@ -34,6 +34,7 @@
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -220,6 +221,7 @@
 | [0238-product-of-array-except-self](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0238-product-of-array-except-self) |
 | [2256-minimum-average-difference](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2256-minimum-average-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String Matching
 |  |
 | ------- |
