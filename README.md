@@ -30,6 +30,7 @@
 | [2301-match-substring-after-replacement](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2301-match-substring-after-replacement) |
 | [2965-find-missing-and-repeated-values](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2965-find-missing-and-repeated-values) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3842-toggle-light-bulbs) |
@@ -110,6 +111,7 @@
 | ------- |
 | [0136-single-number](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0136-single-number) |
 | [0672-bulb-switcher-ii](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## String
 |  |
 | ------- |
@@ -157,16 +159,19 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Graph Theory
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/2097-valid-arrangement-of-pairs) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -254,4 +259,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/0319-bulb-switcher) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kohinoor-14/DSA-FOR-PLACEMENTS/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
